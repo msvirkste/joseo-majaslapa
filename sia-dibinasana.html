@@ -62,15 +62,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --black:#1B3A2C;
-    --white:#ffffff;
-    --linen:#F5F1E8;
-    --gold:#B08D57;
-    --gold-light:#D6BF7F;
-    --ink:#2a2a2a;
-    --ink-soft:#5c5c5c;
-    --hair:#e7e2d4;
-    --maxw:820px;
+    --black:#1F5C63;
+    --black-2:#184A50;
+    --white:#F6F2EB;
+    --gold:#A63820;
+    --gold-light:#D9573A;
+    --ink:#1E2B2F;
+    --ink-soft:#50625F;
+    --hair:#E6DFD3;
+    --hair-dark:#3F7981;
+    --maxw:1120px;
   }
   *{box-sizing:border-box;}
   body{
@@ -135,7 +136,7 @@
     margin-top:56px; padding:36px; background:var(--black); text-align:center;
   }
   .cta-box h3{ color:var(--white); font-size:22px; margin:0 0 10px; }
-  .cta-box p{ color:#C7D6CC; margin:0 0 22px; font-family:'Montserrat',Arial,sans-serif; font-size:15px; }
+  .cta-box p{ color:#F2F3F3; margin:0 0 22px; font-family:'Montserrat',Arial,sans-serif; font-size:15px; }
   .cta-box .price{ color:var(--gold-light); font-weight:700; font-size:20px; }
   .cta-box .btn{
     display:inline-block; font-family:'Montserrat', Arial, sans-serif; font-size:12px; font-weight:600;
@@ -148,12 +149,92 @@
     font-size:13.5px; color:var(--ink-soft); font-family:'Montserrat', Arial, sans-serif; line-height:1.7;
   }
 
-  footer{ background:var(--black); color:#9a9a9a; padding:36px 0; }
+  footer{ background:var(--black); color:#D5DEDD; padding:36px 0; }
   footer .wrap{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
   footer .word{ font-family:'Montserrat', Arial, sans-serif; font-weight:400; letter-spacing:4px; color:var(--gold-light); font-size:15px; }
   footer .fine{ font-size:13px; }
 
   @media (max-width:600px){ h2{ flex-direction:column; gap:2px; } }
+
+  /* === TEHHE-inspired theme: white, light grey, red, slate === */
+  body{ background:var(--white); }
+  header.nav{ background:rgba(255,255,255,.97); border-bottom:1px solid #E6E6E6; box-shadow:0 1px 8px rgba(0,0,0,.05); }
+  .nav-logo{ color:#C4472B; font-weight:600; }
+  .nav-links a{ color:#1F5C63; font-weight:500; }
+  .nav-links a:hover{ color:#C4472B; }
+  .nav-toggle span{ background:#C4472B; }
+  .dropdown{ background:#fff; border:1px solid #E6E6E6; border-top:2px solid #C4472B; box-shadow:0 6px 16px rgba(0,0,0,.08); }
+  .dropdown a{ color:#1F5C63; }
+  .dropdown a:hover{ color:#C4472B; background:#F6F2EB; }
+  .lang-switch a{ color:#8B8F94; }
+  .lang-switch a:hover, .lang-switch a.lang-current{ color:#C4472B; }
+  .lang-switch span{ color:#B2B5B6; }
+  .hero{ background:#F6F2EB; color:#1F5C63; }
+  .hero .word{ color:#C4472B; font-weight:600; }
+  .hero-rule{ background:#C4472B; }
+  .hero .tagline{ color:#1F5C63; }
+  .hero .lead{ color:#1F5C63; font-style:normal; }
+  .btn{ color:#fff; background:#C4472B; border:1px solid #C4472B; }
+  .btn:hover{ background:#A63820; border-color:#A63820; color:#fff; }
+  .eyebrow{ color:#A63820; }
+  .rule{ background:#C4472B; }
+  .process{ background:#fff; }
+  .process-photo figcaption{ color:#50625F; border-left-color:#C4472B; }
+  .process-item .num{ color:#A63820; }
+  .num-bubble{ border-color:#C4472B; color:#A63820; }
+  .ledger-row:hover .num-bubble{ background:#C4472B; color:#fff; }
+  /* dark (slate) sections: white accents for legibility */
+  .about{ background:#1F5C63; color:#fff; }
+  .about .eyebrow, .about .lic{ color:#fff; }
+  .about .rule{ background:#fff; }
+  .about .role{ color:#E8E9EA; }
+  .about .bio{ color:#F2F3F3; }
+  .price-card{ border-top-color:#C4472B; }
+  .price-tier{ border-top-color:#C4472B; }
+  .price-tier .pt-label, .price-tier .pt-features li b{ color:#fff; }
+  .price-tier .pt-cta{ color:#fff; border-color:#fff; }
+  .price-tier .pt-cta:hover{ background:#fff; color:#1F5C63; }
+  .price-cell.custom .range, .price-cell.custom .amount, .price-chips .chip b, .price-hero .label{ color:#A63820; }
+  .whatsapp-btn{ background:#C4472B; color:#fff; }
+  .whatsapp-btn:hover{ background:#A63820; }
+  .contact-form{ border-top-color:#C4472B; background:#1F5C63; border-color:#1F5C63; }
+  .contact-form h4{ color:#fff; }
+  .contact-form input:focus, .contact-form textarea:focus{ border-bottom-color:#fff; }
+  .form-submit{ color:#fff; background:#C4472B; border:1px solid #C4472B; }
+  .form-submit:hover{ background:#A63820; border-color:#A63820; color:#fff; }
+  .form-success{ color:#fff; }
+  .consent-row input[type="checkbox"]{ accent-color:#C4472B; }
+  .consent-row a:hover{ color:#fff; text-decoration:none; }
+  .contact-links a:hover{ color:#C4472B; }
+  footer{ background:#1F5C63; color:#E8E9EA; border-top:6px solid #C4472B; }
+  footer .word, .footer-brand .word{ color:#fff; font-weight:600; }
+  .footer-contact h4{ color:#fff; }
+  .footer-contact a:hover{ color:#fff; text-decoration:underline; }
+  @media (max-width:760px){
+    .nav-links{ background:#fff; border-top:1px solid #E6E6E6; }
+    .nav-links a{ border-bottom:1px solid #EFEFEF; }
+    .dropdown{ background:#F6F2EB; border:none; }
+    .dropdown a{ border-bottom:1px solid #EFEFEF; }
+  }
+
+  footer a, footer .fine a{ color:#E8E9EA; }
+  footer a:hover{ color:#fff; }
+
+  /* === Moderns: siltie neitrāli + dziļā tirkīza + terakota, noapaļoti elementi === */
+  .btn,.form-submit,.whatsapp-btn,.price-tier .pt-cta{ border-radius:999px; }
+  .price-card,.price-tier,.contact-form,.price-cell,.price-chips .chip{ border-radius:16px; }
+  .price-grid{ border-radius:16px; overflow:hidden; }
+  .price-card{ box-shadow:0 10px 30px rgba(31,92,99,.08); }
+  .hero{ background:radial-gradient(900px 480px at 85% 0%, #DCEBE8 0%, rgba(220,235,232,0) 65%), radial-gradient(700px 420px at 0% 100%, #F3DDD3 0%, rgba(243,221,211,0) 60%), #F6F2EB; }
+  .hero .word{ color:#1F5C63; font-weight:700; }
+  .hero-rule{ background:#C4472B; }
+  .nav-logo, footer .word{ color:#1F5C63; font-weight:700; }
+  footer .word, .footer-brand .word{ color:#fff; }
+  .process-photo img{ border-radius:20px; }
+  header.nav{ background:rgba(246,242,235,.92); backdrop-filter:blur(8px); }
+  footer{ border-top-color:#C4472B; }
+  .eyebrow, .process-item .num, .num-bubble, .price-cell.custom .range, .price-cell.custom .amount, .price-chips .chip b, .price-hero .label{ color:#A63820; }
+  .num-bubble{ border-color:#C4472B; }
 </style>
 </head>
 <body>
